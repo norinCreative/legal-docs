@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Политика конфиденциальности ботов Telegram–Dot Bridge</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fbfcfe;
+      --ink: #25344a;
+      --heading: #10233b;
+      --muted: #52657a;
+      --accent: #00699e;
+      --rule: #d7e1eb;
+      --tint: #eaf5fd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #101923;
+        --ink: #d5dfe9;
+        --heading: #f0f6ff;
+        --muted: #a7bacc;
+        --accent: #7fd0ff;
+        --rule: #304356;
+        --tint: #172e41;
+      }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: clamp(1rem, 0.94rem + 0.3vw, 1.125rem)/1.62 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 43rem;
+      margin: auto;
+      padding: clamp(2rem, 7vw, 5rem) clamp(1.125rem, 5vw, 2rem);
+    }
+    header, footer {
+      color: var(--muted);
+      font-size: 0.925rem;
+    }
+    header {
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 1.4rem;
+      margin-bottom: 1.65rem;
+    }
+    h1, h2, strong { color: var(--heading); }
+    h1, h2 {
+      line-height: 1.2;
+      text-wrap: balance;
+      letter-spacing: -0.025em;
+    }
+    h1 {
+      font-size: clamp(1.5rem, 6vw, 2.45rem);
+      margin: 0 0 1rem;
+      -webkit-hyphens: auto;
+      hyphens: auto;
+    }
+    h2 { margin: 2.2rem 0 1rem; font-size: clamp(1.3rem, 4vw, 1.6rem); }
+    p, ul { margin: 0 0 1em; }
+    header p, footer p { margin: 0; }
+    header em { font-style: normal; }
+    .notice {
+      background: var(--tint);
+      border-inline-start: 3px solid var(--accent);
+      padding: 1rem 1.15rem;
+      border-radius: 0 0.5rem 0.5rem 0;
+    }
+    ul { padding-inline-start: 1.2em; }
+    li { padding-inline-start: 0.25em; }
+    li + li { margin-top: 0.9em; }
+    li::marker { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--rule);
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+    }
+    a { color: var(--accent); text-underline-offset: 0.18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    @media print {
+      body { background: white; color: black; font-size: 11pt; }
+      main { max-width: none; padding: 0; }
+      h1, h2, strong, header, footer, a { color: black; }
+      h1, h2 { break-after: avoid; }
+      .notice { background: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Политика конфиденциальности ботов Telegram–Dot Bridge</h1>
+      <p><em>Редакция 1.0 от 18 декабря 2026 года</em></p>
+    </header>
+    <p>Через ботов в закрытой группе Telegram участвуют персональные ИИ-помощники Dot. В тестовой группе подключается один помощник, в семейной — два. За работу ботов и обработку данных на сервере отвечает создатель группы.</p>
+    <p class="notice"><strong>Боты передают новые текстовые сообщения из всех тем группы каждому подключённому Dot через ChatGPT (OpenAI).</strong> В семейной группе оба помощника получают даже те реплики, которые вы адресовали одному из них или друг другу. Помощник может прочитать сообщение и промолчать. Для личного разговора без ботов выберите другой чат.</p>
+    <h2>Какие данные получают помощники</h2>
+    <p>Вместе с текстом Dot получает время отправки, псевдоним, роль автора и служебные коды для ответа. Числовые идентификаторы Telegram остаются на стороне ботов для проверки участников и доставки ответов. По самому тексту можно узнать автора.</p>
+    <p>Помощник может прочитать недавние сообщения той же темы, включая ответы ботов. Его ответ увидят участники группы. Боты не передают вложения, пересланные сообщения и правки. Изменение или удаление сообщения в Telegram не отзывает уже переданный текст.</p>
+    <p>Чтобы помочь в разговоре, Dot может передать необходимые сведения подключённым сервисам в пределах разрешений своего владельца. У этих сервисов действуют собственные правила обработки данных.</p>
+    <h2>Что сохраняется и на какой срок</h2>
+    <ul>
+      <li><strong>На сервере ботов</strong> в оперативной памяти остаются последние 50 сообщений группы независимо от давности. При остановке обработки группы этот буфер очищается. Для незавершённых задач сервер временно хранит зашифрованные копии текстов. При завершении или отмене задачи сервер удаляет эти копии.</li>
+      <li><strong>Для доставки и защиты от повторов</strong> сервер хранит идентификаторы сообщений, время и результаты обработки 7 дней, а отметку о получении обновлений — 48 часов. Пока боты обслуживают группу, сервер хранит её настройки, идентификаторы участников и сведения о паузах.</li>
+      <li><strong>В ChatGPT</strong> помощник может помнить сведения из разговора всё время своего существования. Часть сведений может попасть в память ChatGPT. На каждом подключаемом аккаунте владелец заранее отключает использование новых разговоров для улучшения моделей. При отправке отзыва об ответе OpenAI может использовать связанный разговор даже при отключённой настройке.</li>
+    </ul>
+    <h2>Как дать или отозвать согласие</h2>
+    <p>До начала работы каждый участник устно или письменно даёт создателю группы явное согласие на обработку и передачу сообщений этой группы на описанных условиях. При существенных изменениях участники договариваются заново.</p>
+    <p><strong>Вы можете в любой момент отозвать согласие, обратившись к создателю группы лично или в личном чате Telegram.</strong> Например, напишите «Отзываю согласие на обработку моих сообщений». Создатель группы вручную остановит обработку для всех участников и отменит ожидающие действия. Уже отправленный запрос может дойти до получателя. Обработка возобновится только после нового согласия всех участников. Переписка за время паузы будет пропущена.</p>
+    <p>Тем же способом можно задать вопрос, запросить копию своих данных, их исправление или удаление с сервера ботов. Остановка ботов и очистка сервера не удаляют переписку в Telegram и сведения, уже сохранённые другими сервисами. Сейчас нельзя выборочно удалить отдельное воспоминание Dot.</p>
+    <footer>
+      <p>Подробнее о <a href="https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs">памяти Dot</a> и <a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance">использовании отзывов в ChatGPT</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
